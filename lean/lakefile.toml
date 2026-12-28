@@ -1,0 +1,12 @@
+name = "erdos1111_fractional_chromatic_lean4"
+version = "1.0.0"
+defaultTargets = ["PalomarSolution"]
+
+[[lean_lib]]
+name = "R4Erdos1111"
+
+[[lean_lib]]
+name = "PalomarChallenge"
+
+[[lean_lib]]
+name = "PalomarSolution"

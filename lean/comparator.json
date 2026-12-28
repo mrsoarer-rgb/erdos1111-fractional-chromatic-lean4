@@ -1,0 +1,18 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "theorem_names": [
+    "Erdos1111Palomar.erdos1111_fractional_le_133_20",
+    "Erdos1111Palomar.erdos1111_theorem16B_regular_c5_covered",
+    "Erdos1111Palomar.erdos1111_theorem16B_vertex_transitive",
+    "Erdos1111Palomar.erdos1111_theorem16B_vt_fractional",
+    "Erdos1111Palomar.inClassF_noC5_subset_four_colorable",
+    "Erdos1111Palomar.control_623_100_lt_four_plus_sqrt5"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

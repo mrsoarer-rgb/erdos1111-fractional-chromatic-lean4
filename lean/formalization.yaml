@@ -1,0 +1,182 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: v0.4
+project:
+  name: Unconditional Fractional Chromatic Bounds chi_f(F) <= 133/20 and Regular/Vertex-Transitive <= 623/100 < 4+sqrt(5) for Erdos Problem #1111
+  description: >-
+    Complete end-to-end standalone zero-Mathlib Lean 4.35.0 object-level formalization over finite
+    simple graphs `Graph (Fin n)` of the author's fractional chromatic bounds for Erdős Problem #1111
+    (El-Zahar–Erdős 1985; Zenodo v10 doi:10.5281/zenodo.25700373). Let F denote the class of finite
+    triangle-free graphs containing no two vertex-disjoint anticomplete simple odd cycles (`InClassF`).
+    The repository proves directly from the graph definitions (with zero external imports, zero sorry
+    in `PalomarSolution.lean`, zero native_decide, and strictly standard Lean 4 core axioms):
+    (1) Theorem 16 (`erdos1111_fractional_le_133_20`): for every finite `G ∈ F` and integer vertex
+    weighting `w : Fin n → Nat` with `α_w(G) ≤ a`, `20 * sumFinNat w ≤ 133 * a` (the integer-weight
+    LP dual inequality, which implies χ_f(G) ≤ 133/20 = 6.65 by rational polyhedral scaling);
+    (2) Theorem 16B(a) (`erdos1111_theorem16B_regular_c5_covered`): for every finite d-regular
+    `IsC5Covered` (standard C_5-covered under `InClassF`) `G ∈ F` with `α(G) ≤ a`,
+    `100 * n ≤ 623 * a` (for nonempty `G`, equivalently |V(G)|/α(G) ≤ 623/100 < 4 + √5; holds
+    trivially for `n = 0` without dividing by α(G));
+    (3) Theorem 16B(b) (`erdos1111_theorem16B_vertex_transitive` and `erdos1111_theorem16B_vt_fractional`):
+    for every finite vertex-transitive `G ∈ F` (automatically either C_5-covered or C_5-free) and
+    every integer vertex weighting `w : Fin n → Nat` with `α_w(G) ≤ a`, `100 * n ≤ 623 * a` and
+    `100 * sumFinNat w ≤ 623 * a` (via finite automorphism-group orbit-stabilizer averaging inside Lean 4);
+    (4) Four-colorability of every C_5-free induced subgraph of `G ∈ F`
+    (`inClassF_noC5_subset_four_colorable`); and
+    (5) Exact integer verification of the barrier `623/100 < 4 + √5`
+    (`control_623_100_lt_four_plus_sqrt5`).
+    The integer chromatic conjecture χ(F) ≤ 6 remains open and is not claimed resolved here.
+  authors:
+  - Reid Ryo Kawane
+  responsible_maintainers:
+  - Reid Ryo Kawane
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - cs.LO
+  msc2020:
+  - "05C15"
+  - "05C35"
+  - "05C72"
+  - "03B35"
+  - "68V15"
+sources:
+- title: Unconditional Object-Level Lean 4 Graph Proofs of chi_f(F) <= 133/20 = 6.65 (Theorem 16) and Regular/Vertex-Transitive <= 623/100 < 4+sqrt(5) (Theorem 16B), Infinite Strict-F_5 Lower Bound chi_f(G_k) -> 5, and Machine-Checked Obstructions for Erdos Problem #1111 (v10)
+  authors:
+  - Reid Ryo Kawane
+  id: https://doi.org/10.5281/zenodo.25700373
+  type: preprint
+  location: Theorem 16, Theorem 16B(a), Theorem 16B(b), and v10 Addendum
+  relationship: formalizes
+  author_endorsement: participated
+  note: >-
+    Author's companion Zenodo preprint and verification archive (v10, superseding v9
+    doi:10.5281/zenodo.25679697 and v7 doi:10.5281/zenodo.25365473). This repository contains the
+    complete end-to-end object-level Lean 4.35.0 proofs of Theorem 16, Theorem 16B(a)/(b), and
+    C_5-free 4-colorability directly over finite graphs `Graph (Fin n)`.
+- title: On the existence of two non-neighboring subgraphs
+  authors:
+  - M. El-Zahar
+  - P. Erdős
+  id: https://www.erdosproblems.com/1111
+  type: article
+  relationship: background
+  author_endorsement: not-contacted
+  note: >-
+    Original problem formulation (Combinatorica 5, 1985, 295-300) and Erdős Problem #1111
+    catalog entry (T. Bloom). The integer conjecture χ(F) ≤ 6 remains open.
+- title: Independent Review Record for Erdős Problem #1111 (fsuszs)
+  authors:
+  - Patrick White
+  id: https://erdosproblemaday.com/submission/fsuszs
+  type: other
+  relationship: background
+  author_endorsement: not-contacted
+  note: >-
+    Independent review record confirming v9 Theorem 16 (`chi_f <= 133/20`) via `leanchecker --fresh`
+    with standard axioms only and motivating the v10 Theorem 16B graph-to-formula Lean proof.
+status:
+  scope: >-
+    6 standalone zero-Mathlib Lean 4.35.0 target theorems over finite simple graphs `Graph (Fin n)`
+    with zero external imports, zero sorry in `PalomarSolution.lean`, zero native_decide, and
+    strictly standard Lean 4 core axioms (`propext`, `Classical.choice`, `Quot.sound`). The weighted
+    fractional chromatic bound `χ_f(G) ≤ p/q` is stated directly in its exact LP-dual integer form:
+    for every `w : Fin n → Nat` and `a : Nat` with `α_w(G) ≤ a`, `q * sumFinNat w ≤ p * a` (which is
+    equivalent to `χ_f(G) ≤ p/q` for all finite graphs by LP strong duality and rational scaling;
+    the LP duality equivalence with fractional cover weight is standard background and not separately
+    re-proved in Lean). The integer chromatic conjecture `χ(F) ≤ 6` remains open and is not claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Erdos1111Palomar.erdos1111_fractional_le_133_20
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Erdos1111Palomar.erdos1111_theorem16B_regular_c5_covered
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Erdos1111Palomar.erdos1111_theorem16B_vertex_transitive
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Erdos1111Palomar.erdos1111_theorem16B_vt_fractional
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Erdos1111Palomar.inClassF_noC5_subset_four_colorable
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Erdos1111Palomar.control_623_100_lt_four_plus_sqrt5
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+fidelity:
+  divergences: >-
+    No external library dependencies are used; finite graphs, simple odd cycles, anticompleteness,
+    weighted independence number `α_w`, regularity, `IsC5`/`IsC5Covered`, and vertex-transitivity
+    are defined directly in ~100 lines at the top of `PalomarChallenge.lean`. Note on `IsC5`:
+    defined as a length-5 closed walk `∀ i : Fin 5, G.Adj (c i) (c (i + 1))` without requiring
+    injectivity or chordlessness in isolation; under `TriangleFree G` (hence under `InClassF G`,
+    which guards every theorem using `IsC5` or `IsC5Covered`), every `IsC5` is automatically an
+    injective induced 5-cycle (any repeated vertex or chord produces a loop or triangle).
+    Fractional chromatic upper bounds `χ_f(G) ≤ p/q` are formulated in their exact integer-weight
+    dual form `q * ∑_v w(v) ≤ p * a` for `w : Fin n → Nat` with `α_w(G) ≤ a` (implying the real-weight
+    fractional chromatic bound `χ_f(G) ≤ p/q` for finite graphs by rational polyhedral scaling of the
+    LP dual, avoiding floating-point or Real/Rat imports). For `n = 0` (empty graph), quotient
+    expressions `|V(G)|/α(G)` are undefined (`0/0`), whereas the formalized integer inequalities
+    `100 * n ≤ 623 * a` and `20 * sumFinNat w ≤ 133 * a` hold vacuously (`0 ≤ 623 * a`, `0 ≤ 133 * a`).
+automation:
+  methods:
+  - method: manual
+    prompting_notes: >-
+      Reid Ryo Kawane directed the mathematical proof strategy, graph-to-polynomial reductions,
+      adversarial audits, clean-room verification, and final `lake build` / `leanchecker --fresh` /
+      `lake comparator` checks.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    - DeepSeek-V4.1-Flash (local statement-fidelity audit)
+    framework: Antigravity
+    tool_setup: >-
+      Standalone zero-Mathlib Lean 4.35.0, `leanchecker --fresh`, `lake comparator`, and local
+      statement-fidelity review.
+  notes: >-
+    AI-assisted formalization and proof engineering under human direction and audit. Every target
+    theorem in `PalomarSolution.lean` compiles with zero external imports, zero sorry, zero
+    native_decide, and strictly standard Lean 4 core axioms.
+review:
+  status: self-assessed
+  notes: >-
+    Theorem 16 (`erdos1111_fractional_le_133_20`) was independently built and checked via
+    `leanchecker --fresh` in the v9 Erdős Problem a Day review (erdosproblemaday.com/submission/fsuszs).
+    The complete v10 development including Theorem 16B (`Theorem16BGraph.lean`, `PalomarSolution.lean`)
+    is self-assessed and mechanically verified locally via `lake build`, `leanchecker --fresh`, and
+    `lake comparator`.
