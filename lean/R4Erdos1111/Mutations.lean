@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.C5Reduction
+
 /-
   R4Erdos1111.Mutations — hostile negative controls (zero-Mathlib, kernel `decide` only).
 
@@ -5,7 +8,9 @@
   M2. Shrink {v2,v3,v4} to two vertices {v3,v4} ==> D is NOT dominated
       (C5 + one double neighbour adjacent to v0, v2).  Three consecutive are needed.
 -/
-import R4Erdos1111.C5Reduction
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -85,3 +90,5 @@ theorem C5P_main_applies : C5P.Adj 5 (cyc 2) ∨ C5P.Adj 5 (cyc 3) ∨ C5P.Adj 5
   erdos1111_D_dominated C5P_triangleFree C5P_isC5 C5P_double
 
 end R4Erdos1111
+
+end

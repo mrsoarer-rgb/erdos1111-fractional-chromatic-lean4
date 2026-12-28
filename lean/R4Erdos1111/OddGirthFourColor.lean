@@ -1,3 +1,5 @@
+module
+
 /-
   Erdos Problem #1111: Exact Sharp Four-Colorability for All Odd Girth g >= 7
   and Odd-Girth-5 Structural Corollaries
@@ -29,6 +31,8 @@
        anticomplete odd closed walks (M_3(C_7) in F), and has exact chromatic number 4
        (proving chi*(F_7) = 4, d_7(3,3) = 5 sharp).
 -/
+
+@[expose] public section
 
 namespace Erdos1111
 
@@ -2502,3 +2506,5 @@ theorem M3C7_not_three_colorable : ¬ Colorable M3C7 3 := by
 end SharpnessM3C7
 
 end Erdos1111
+
+end

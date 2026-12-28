@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.WalksAndBipartite
+
 /-
   R4Erdos1111.Girth5AndForcing — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -33,7 +36,9 @@
      Self-contained proof that every `{C_3, C_4}`-free graph `G ∈ F` is 5-colorable
      (so every `χ ≥ 6` graph in `F` MUST contain a `C_4`).
 -/
-import R4Erdos1111.WalksAndBipartite
+
+@[expose] public section
+
 
 universe u v
 
@@ -1177,3 +1182,5 @@ theorem dist3_oddCycle_collapse {G : Graph V} (hF : InClassF G) (v : V)
   · rintro _ _ ⟨i, rfl⟩ ⟨j, rfl⟩ hadj; exact (hdisj i j).2 hadj
 
 end R4Erdos1111
+
+end

@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Theorem10Fractional
+
 /-
   R4Erdos1111.OddGirthFractional — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -8,7 +11,9 @@
   shortest-odd-cycle homomorphism and attachment-window lemmas from
   `OddGirthFourColor.lean` and `Theorem10Fractional.lean`.
 -/
-import R4Erdos1111.Theorem10Fractional
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -1199,3 +1204,5 @@ theorem lemma6_Zlo_cap {n : Nat} (G : Graph (Fin n)) (hF : InClassF G)
       omega
 
 end R4Erdos1111
+
+end

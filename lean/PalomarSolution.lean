@@ -1,3 +1,6 @@
+module
+import R4Erdos1111.Theorem16BGraph
+
 /-
   PalomarSolution.lean
   Complete standalone zero-Mathlib Lean 4.35.0 proof of all 6 target theorems in
@@ -5,7 +8,9 @@
   the public object-level interface directly into `R4Erdos1111.Theorem16Graph` and
   `R4Erdos1111.Theorem16BGraph`.
 -/
-import R4Erdos1111.Theorem16BGraph
+
+@[expose] public section
+
 
 namespace Erdos1111Palomar
 
@@ -196,3 +201,5 @@ theorem control_623_100_lt_four_plus_sqrt5 :
   decide
 
 end Erdos1111Palomar
+
+end

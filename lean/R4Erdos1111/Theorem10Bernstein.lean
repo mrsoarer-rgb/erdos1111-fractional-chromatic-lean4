@@ -1,3 +1,5 @@
+module
+
 /-
   R4Erdos1111.Theorem10Bernstein — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -11,6 +13,8 @@
                          - 92 * eta * wz * a * wu - 184 * (a - eta) * a * wu^2
     Q2116(a, wz, eta)  = 12 * P0_529(a, wz, eta) - L46(a, wz, eta)^2
 -/
+
+@[expose] public section
 
 namespace R4Erdos1111
 
@@ -291,3 +295,5 @@ theorem theorem10_poly_strict_pos {a wz eta E : Int}
     omega
 
 end R4Erdos1111
+
+end

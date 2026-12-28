@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.C5Reduction
+
 /-
   R4Erdos1111.WalksAndBipartite — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -7,7 +10,9 @@
 
   All results work for arbitrary (not necessarily finite) vertex types `V`.
 -/
-import R4Erdos1111.C5Reduction
+
+@[expose] public section
+
 
 universe u
 
@@ -521,3 +526,5 @@ theorem exists_shortest_odd_walk_of_not_2colorable {G : Graph V}
   exact hmin L' (by omega) ⟨w', hw'⟩
 
 end R4Erdos1111
+
+end

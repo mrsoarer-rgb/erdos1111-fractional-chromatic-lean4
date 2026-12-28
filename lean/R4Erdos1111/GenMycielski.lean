@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.MycielskiAndS
+
 /-
   R4Erdos1111.GenMycielski — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -13,7 +16,9 @@
   Thus NO Mycielskian or generalized Mycielskian `M_r(H)` (`r ≥ 2`) can ever
   achieve `χ ≥ 6` inside `F`.
 -/
-import R4Erdos1111.MycielskiAndS
+
+@[expose] public section
+
 
 universe u
 
@@ -216,3 +221,5 @@ theorem genMyc_in_F_five_colorable {H : Graph V} {r : Nat} (hr : 2 ≤ r)
   genMyc_colorable_succ (sClass_four_colorable (genMyc_in_F_implies_S hr hF))
 
 end R4Erdos1111
+
+end

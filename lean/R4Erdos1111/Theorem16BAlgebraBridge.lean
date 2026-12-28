@@ -1,3 +1,7 @@
+module
+public import R4Erdos1111.Theorem16BBernstein
+public import R4Erdos1111.Theorem16BUpperStrip
+
 /-
   R4Erdos1111.Theorem16BAlgebraBridge — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -8,8 +12,9 @@
 
   Zero Real, zero Rat, zero sorry, zero native_decide, zero custom axioms.
 -/
-import R4Erdos1111.Theorem16BBernstein
-import R4Erdos1111.Theorem16BUpperStrip
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -1905,3 +1910,5 @@ theorem thm16B_contradiction_of_graph_ineqs {D W s u : Int}
         · exact bridge_U04_hi_hiU hD hec (by omega) (by omega) (by omega) (by omega) (by omega) (by omega) hGraphAC
 
 end R4Erdos1111
+
+end

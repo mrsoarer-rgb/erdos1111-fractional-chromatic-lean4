@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Poly5Bernstein
+
 /-
   R4Erdos1111.Theorem16BBernstein — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -10,7 +13,9 @@
     - Exact 17-box coverage of [623/100, 323/50] x [0, 1] x [0, 1]
   (0 sorry, 0 native_decide, 0 Lean.ofReduceBool).
 -/
-import R4Erdos1111.Poly5Bernstein
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -2116,3 +2121,5 @@ theorem theorem16B_all_17_boxes_refuted {D W s u : Int} (hD : 0 < D)
                   · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (pos16b_B15_hW1a_h2_main hD (by omega) (by omega) (by omega) (by omega) (by omega) (by omega))))))))))))))))
 
 end R4Erdos1111
+
+end

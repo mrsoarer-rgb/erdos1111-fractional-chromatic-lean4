@@ -1,3 +1,9 @@
+module
+public import R4Erdos1111.C5Reduction
+public import R4Erdos1111.WalksAndBipartite
+public import R4Erdos1111.OddGirthFourColor
+public import R4Erdos1111.Theorem10Bernstein
+
 /-
   R4Erdos1111.Theorem10Fractional — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -26,10 +32,8 @@
        reduces directly to `theorem10_poly_strict_pos` (`Theorem10Bernstein.lean`) — contradiction!
 -/
 
-import R4Erdos1111.C5Reduction
-import R4Erdos1111.WalksAndBipartite
-import R4Erdos1111.OddGirthFourColor
-import R4Erdos1111.Theorem10Bernstein
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -1626,3 +1630,5 @@ theorem control_c5_fractional_bound :
   decide
 
 end R4Erdos1111
+
+end

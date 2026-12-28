@@ -1,9 +1,13 @@
+module
+
 /-
   R4Erdos1111.Poly5Bernstein — zero-Mathlib, Lean 4.35.0 core only.
 
   Kernel-verified 5-variable integer polynomial reflection engine + 4D Bernstein
   strict-positivity soundness theorem (0 sorry, 0 native_decide, 0 axioms).
 -/
+
+@[expose] public section
 
 namespace R4Erdos1111
 
@@ -476,3 +480,5 @@ theorem evalBern3_pos {u0 v0 u1 v1 u2 v2 : Int}
   exact evalBern1_pos hu2 hv2 h2 d2 t2 hl2 hall2
 
 end R4Erdos1111
+
+end

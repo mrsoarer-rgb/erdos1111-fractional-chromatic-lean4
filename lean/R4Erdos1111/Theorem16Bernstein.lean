@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Theorem16Defs
+
 /-
   R4Erdos1111.Theorem16Bernstein — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -7,7 +10,9 @@
   admissible domain [0, 406/113] x [0, 7/20] x [0, 1] x [0, 1]
   (0 sorry, 0 native_decide, 0 axioms).
 -/
-import R4Erdos1111.Theorem16Defs
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -921,3 +926,5 @@ theorem theorem16_all_21_boxes_refuted {D w e f s : Int} (hD : 0 < D)
             · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr ⟨hw_B, he_hi, he3hi, box_Z4d_hi_pos hD (by omega) (by omega) (by omega) (by omega) (by omega) (by omega) hs0 hs1⟩))))))))))
 
 end R4Erdos1111
+
+end

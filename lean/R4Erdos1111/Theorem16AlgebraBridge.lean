@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Theorem16Bernstein
+
 /-
   R4Erdos1111.Theorem16AlgebraBridge — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -8,7 +11,9 @@
 
   Zero Real, zero Rat, zero sorry, zero native_decide, zero custom axioms.
 -/
-import R4Erdos1111.Theorem16Bernstein
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -577,3 +582,5 @@ theorem thm16_contradiction_of_graph_ineqs {aI W_Z eta E B : Int}
                 (hF3_25 (hde_to_a he_hi) true false (fun hc => by cases hc) (fun _ => h3e_ge he3hi))
 
 end R4Erdos1111
+
+end

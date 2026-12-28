@@ -1,3 +1,5 @@
+module
+
 /-
   PalomarChallenge.lean
   Standalone zero-Mathlib Lean 4.35.0 formal challenge specifying the object-level
@@ -37,6 +39,9 @@
 
   Companion Zenodo archive (v10): https://doi.org/10.5281/zenodo.25700373
 -/
+
+@[expose] public section
+
 namespace Erdos1111Palomar
 
 open Classical
@@ -186,3 +191,5 @@ theorem control_623_100_lt_four_plus_sqrt5 :
   sorry
 
 end Erdos1111Palomar
+
+end

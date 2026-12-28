@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Theorem10Fractional
+
 /-
   R4Erdos1111.BipartiteFlow — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -12,7 +15,9 @@
 
   Zero Real, zero Rat, zero LP library, zero sorry, zero native_decide.
 -/
-import R4Erdos1111.Theorem10Fractional
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -406,3 +411,5 @@ theorem weighted_konig_flow {n : Nat} (G : Graph (Fin n)) (wI : Fin n → Int)
   exact ⟨m, S, hm, hS_sub, hS_cov, by omega⟩
 
 end R4Erdos1111
+
+end

@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Poly5Bernstein
+
 /-
   R4Erdos1111.Theorem16BUpperStrip — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -7,7 +10,9 @@
   [623/100, 133/20] × [0, 1].
   (0 sorry, 0 native_decide, 0 Lean.ofReduceBool).
 -/
-import R4Erdos1111.Poly5Bernstein
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -412,3 +417,5 @@ theorem pos16b_U04_hi_hiU_main {D W s u : Int} (hD : 0 < D)
   exact evalBern3_pos (by omega) (by omega) (by omega) (by omega) (by omega) (by omega) (by omega) (by omega) (by omega) hpos
 
 end R4Erdos1111
+
+end

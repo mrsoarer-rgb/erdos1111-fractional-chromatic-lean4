@@ -1,3 +1,5 @@
+module
+
 /-
   R4Erdos1111.C5Reduction  —  zero-Mathlib, Lean 4.35.0 core only.
 
@@ -24,6 +26,8 @@
   "chi(G) <= 3 + chi(H)" is stated in its standard minimality-free form:
   for every k, H k-colourable  ==>  G (k+3)-colourable.
 -/
+
+@[expose] public section
 
 universe u
 
@@ -352,3 +356,5 @@ theorem erdos1111_D_dominated (htf : TriangleFree G) (hc : IsC5 G c) {u : V}
 end C5
 
 end R4Erdos1111
+
+end

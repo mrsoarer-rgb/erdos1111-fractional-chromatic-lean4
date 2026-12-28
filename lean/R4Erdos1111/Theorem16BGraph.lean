@@ -1,3 +1,7 @@
+module
+public import R4Erdos1111.Theorem16Graph
+public import R4Erdos1111.Theorem16BAlgebraBridge
+
 /-
   R4Erdos1111.Theorem16BGraph — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -22,8 +26,9 @@
 
   Zero Real, zero Rat, zero Mathlib, zero sorry, zero native_decide, zero custom axioms.
 -/
-import R4Erdos1111.Theorem16Graph
-import R4Erdos1111.Theorem16BAlgebraBridge
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -3678,3 +3683,5 @@ theorem control_c5_theorem16B_bound :
   decide
 
 end R4Erdos1111
+
+end

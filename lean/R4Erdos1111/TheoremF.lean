@@ -1,3 +1,7 @@
+module
+public import R4Erdos1111.C5Reduction
+public import R4Erdos1111.WalksAndBipartite
+
 /-
   R4Erdos1111.TheoremF — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -14,8 +18,8 @@
   Zero `sorry`, zero `axiom`, zero `native_decide`, zero finiteness assumption on `V`.
 -/
 
-import R4Erdos1111.C5Reduction
-import R4Erdos1111.WalksAndBipartite
+@[expose] public section
+
 
 universe u
 
@@ -234,3 +238,5 @@ theorem strong_c5_all_priv_pairs_joined {G : Graph V} [DecidableRel G.Adj]
 end TheoremF
 
 end R4Erdos1111
+
+end

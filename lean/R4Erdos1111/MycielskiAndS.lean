@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.WalksAndBipartite
+
 /-
   R4Erdos1111.MycielskiAndS — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -12,7 +15,9 @@
                                             M5 = M(M4) ∈ F (chi=5), M5 ∉ S (explicit edge + C5
                                             witness), M6 = M(M5) ∉ F.
 -/
-import R4Erdos1111.WalksAndBipartite
+
+@[expose] public section
+
 
 universe u
 
@@ -541,3 +546,5 @@ theorem M6_not_in_F : ¬ InClassF (Mycielski M5) :=
   fun h => M5_not_in_S_explicit ((mycielski_in_F_iff_S (mycielski_triangleFree M4_triangleFree)).1 h)
 
 end R4Erdos1111
+
+end

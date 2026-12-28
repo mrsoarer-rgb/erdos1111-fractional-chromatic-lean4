@@ -1,3 +1,6 @@
+module
+public import R4Erdos1111.Poly5Bernstein
+
 /-
   R4Erdos1111.Theorem16Defs — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -7,7 +10,9 @@
   Poly5 reflections + soundness proofs, and all algebraic derivation identities
   from §§2-5 of the self-contained v7 proof (0 sorry, 0 native_decide, 0 axioms).
 -/
-import R4Erdos1111.Poly5Bernstein
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -271,3 +276,5 @@ theorem lemma7_Q_2_5_nonneg {D e t : Int}
   omega
 
 end R4Erdos1111
+
+end

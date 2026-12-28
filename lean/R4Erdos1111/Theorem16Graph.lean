@@ -1,3 +1,8 @@
+module
+public import R4Erdos1111.OddGirthFractional
+public import R4Erdos1111.BipartiteFlow
+public import R4Erdos1111.Theorem16AlgebraBridge
+
 /-
   R4Erdos1111.Theorem16Graph — zero-Mathlib, Lean 4.35.0 core only.
 
@@ -26,9 +31,9 @@
 
   Zero Real, zero Rat, zero Mathlib, zero sorry, zero native_decide, zero custom axioms.
 -/
-import R4Erdos1111.OddGirthFractional
-import R4Erdos1111.BipartiteFlow
-import R4Erdos1111.Theorem16AlgebraBridge
+
+@[expose] public section
+
 
 namespace R4Erdos1111
 
@@ -2937,3 +2942,5 @@ theorem control_c5_fractional_bound_133_20 :
   decide
 
 end R4Erdos1111
+
+end
