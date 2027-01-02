@@ -20,7 +20,7 @@ All public graph definitions (`Graph`, `TriangleFree`, `IsOddCycle`, `Anticomple
    For every finite $d$-regular $C_5$-covered graph `G ∈ F` with `AlphaLe G a`,
    $$100\,n \;\le\; 623\,a \qquad\bigl(|V(G)|/\alpha(G) \le \tfrac{623}{100} = 6.23 < 4 + \sqrt{5}\bigr).$$
 3. **`Erdos1111Palomar.erdos1111_theorem16B_vertex_transitive` (Theorem 16B(b), unweighted):**
-   For every finite vertex-transitive graph `G ∈ F` (both $C_5$-covered and $C_5$-free) with `AlphaLe G a`,
+   For every finite vertex-transitive graph `G ∈ F` (either $C_5$-covered or $C_5$-free) with `AlphaLe G a`,
    $$100\,n \;\le\; 623\,a.$$
 4. **`Erdos1111Palomar.erdos1111_theorem16B_vt_fractional` (Theorem 16B(b), full weighted fractional):**
    For every finite vertex-transitive graph `G ∈ F` and every vertex weighting `w : Fin n → Nat` with `AlphaWLe G w a`,

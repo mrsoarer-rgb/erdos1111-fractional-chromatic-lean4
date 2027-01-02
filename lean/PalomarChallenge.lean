@@ -18,11 +18,12 @@ module
          with `α(G) ≤ a`, `100 * n ≤ 623 * a`
          (for nonempty `G`, equivalently `|V(G)| / α(G) ≤ 623/100 < 4 + √5`).
 
-    3. Theorem 16B(b) (`erdos1111_theorem16B_vertex_transitive`,
-                       `erdos1111_theorem16B_vt_fractional`):
-         For every finite vertex-transitive graph `G ∈ F` (automatically either
-         `C_5`-covered or `C_5`-free) and every vertex weighting `w : Fin n → Nat`
-         with `α_w(G) ≤ a`, `100 * n ≤ 623 * a` and `100 * sumFinNat w ≤ 623 * a`
+    3. Theorem 16B(b), for every finite vertex-transitive graph `G ∈ F` (automatically either
+         `C_5`-covered or `C_5`-free):
+         (i) unweighted (`erdos1111_theorem16B_vertex_transitive`): if `α(G) ≤ a`, then
+         `100 * n ≤ 623 * a`;
+         (ii) weighted (`erdos1111_theorem16B_vt_fractional`): for every vertex weighting
+         `w : Fin n → Nat` with `α_w(G) ≤ a`, `100 * sumFinNat w ≤ 623 * a`
          (integer-weight dual form; implies `χ_f(G) ≤ 623/100 < 4 + √5` via rational scaling).
 
     4. Four-colorability of C_5-free induced subgraphs (`inClassF_noC5_subset_four_colorable`):
